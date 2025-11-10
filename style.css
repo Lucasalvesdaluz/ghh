@@ -1,0 +1,462 @@
+/* Reset CSS */
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+b,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 100%;
+  font: inherit;
+  vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+menu,
+nav,
+section {
+  display: block;
+}
+body {
+  line-height: 1;
+}
+ol,
+ul {
+  list-style: none;
+}
+blockquote,
+q {
+  quotes: none;
+}
+blockquote:before,
+blockquote:after,
+q:before,
+q:after {
+  content: "";
+  content: none;
+}
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+html {
+  font: 10rem;
+}
+
+a {
+  text-decoration: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --amarelo: #ffe600;
+}
+/* --------------------------------------CABEÇALHO------------------------------------- */
+@keyframes cabeçalho {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 0%);
+  }
+
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%);
+  }
+}
+
+@keyframes slogan {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 250%);
+  }
+
+  to {
+    opacity: 1;
+    transform: translate(-50%, 150%);
+  }
+}
+
+header {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  background-image: linear-gradient(rgb(79 78 78 / 80%), rgb(127 127 127 / 80%)),
+    url(Imagens_cabeçalho/Retratos_cabeçalho.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.topo-cabeçalho {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  background-color: white;
+  padding: 0.8rem 1rem;
+}
+
+.topo-cabeçalho h2 {
+  color: black;
+  font-size: 2rem;
+}
+
+.menu-principal {
+  display: flex;
+  align-items: center;
+  justify-content: right;
+  width: 82%;
+  gap: 2rem;
+  min-width: 609.1px;
+}
+
+.menu-principal a {
+  color: black;
+  font-size: 1.3rem;
+  cursor: pointer;
+}
+
+.menu-principal a:hover,
+#simbolo-menu-fechado:hover,
+#menu-mobile a:hover {
+  color: rgb(79 78 78 / 80%);
+}
+
+#simbolo-menu-fechado,
+#simbolo-menu-aberto {
+  display: none;
+  font-size: 3rem;
+  cursor: pointer;
+}
+
+#menu-mobile {
+  display: none;
+  flex-direction: column;
+  text-align: center;
+  font-size: 1.8rem;
+  background-color: white;
+  padding: 1rem;
+  line-height: 2.3rem;
+  width: 100%;
+}
+
+#menu-mobile a {
+  color: black;
+  text-decoration: none;
+}
+
+h1 {
+  font-size: 6rem;
+  opacity: 0;
+  transform: translate(-50%, -50%);
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  color: white;
+  animation: cabeçalho 1s ease-out forwards;
+}
+
+.slogan {
+  font-size: 2rem;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  color: white;
+  transform: translate(-50%, 150%);
+  animation: slogan 1s ease-out forwards;
+  animation-delay: 1.2s;
+  opacity: 0;
+  display: flex;
+  justify-content: center;
+}
+/* -----------------------------------------Quem nós somos----------------------------- */
+#quemnossomos {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem;
+  background-color: white;
+}
+
+#quemnossomos h2 {
+  font-size: 3.5rem;
+  margin-bottom: 1.6rem;
+  color: black;
+  font-weight: 700;
+}
+
+.caixa-paragrafos-quemsomosnos {
+  font-size: 1.8rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  line-height: 2rem;
+  width: 50%;
+  color: black;
+  text-align: center;
+}
+
+.caixa-paragrafos-quemsomosnos span {
+  color: black;
+  font-weight: bold;
+}
+
+/* ------------------------------------------Nossos trabalhos------------------------------- */
+#nossos-trabalhos {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem;
+  gap: 1rem;
+  background-color: white;
+  background-image: linear-gradient(
+      rgba(79, 79, 79, 0.9),
+      rgba(79, 79, 79, 0.9)
+    ),
+    url(Imagens_quemnossomos/IMG_1987.JPG);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  background-position: 100%;
+}
+
+#nossos-trabalhos h2 {
+  font-size: 3.5rem;
+  margin-bottom: 1.6rem;
+  color: white;
+  font-weight: 700;
+}
+
+.paragrafo-nossos-trabalhos {
+  font-size: 1.8rem;
+  line-height: 2rem;
+  width: 70%;
+  text-align: center;
+  margin-bottom: 2rem;
+  color: white;
+}
+
+.caixa-nossos-trabalhos {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+}
+
+.trabalhos {
+  width: 30%;
+  display: flex;
+  flex-direction: column;
+  max-height: 329.6px;
+  cursor: pointer;
+}
+
+.imagem {
+  width: 100%;
+  border-top: solid 4px #ead7c3;
+  border-bottom: solid 1px #ead7c3;
+  border-right: solid 4px #ead7c3;
+  border-left: solid 4px #ead7c3;
+  border-top-left-radius: 25px;
+  border-top-right-radius: 25px;
+  max-height: 287.3px;
+}
+
+.nomes-casais {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  font-size: 1.6rem;
+  background-color: #ead7c3;
+  color: black;
+  padding: 0.5rem;
+  border-bottom-left-radius: 25px;
+  border-bottom-right-radius: 25px;
+  border-top: solid 3px #ead7c3;
+  border-bottom: solid 4px #ead7c3;
+  border-right: solid 4px #ead7c3;
+  border-left: solid 4px #ead7c3;
+}
+
+/* ------------------------------------------Depoimentos--------------------------------- */
+#depoimentos {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#depoimentos p {
+  font-size: 3.5rem;
+  margin-bottom: 1.6rem;
+}
+.caixa-prints-depoimentos {
+  display: flex;
+  align-items: flex-start;
+}
+
+.prints-depoimentos:nth-child(1) {
+  width: 22rem;
+}
+
+.prints-depoimentos:nth-child(2) {
+  width: 27rem;
+}
+
+.prints-depoimentos:nth-child(3) {
+  width: 27rem;
+}
+
+/* ------------------------------------------contato-------------------------- */
+#contato {
+  padding: 2rem;
+  background-image: linear-gradient(
+      rgba(79, 79, 79, 0.9),
+      rgba(79, 79, 79, 0.9)
+    ),
+    url(Imagens_CTA/wanderson_larissa.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  background-position: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+#contato p {
+  font-size: 2rem;
+  margin-bottom: 1.6rem;
+  width: 40%;
+  color: white;
+  line-height: 2.3rem;
+}
+
+#contato span {
+  color: #ead7c3;
+  font-weight: bold;
+}
+
+#contato a {
+  font-size: 2rem;
+  color: #000000;
+  background-color: #c9a86a;
+  border: solid 1px #c9a86a;
+  border-radius: 25px;
+  height: 3rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 20%;
+}
+
+#contato a:hover {
+  background-color: #a07f4f;
+  border-color: #a07f4f;
+}
+
+/* ------------------------------------------Responsividade-------------------------- */
+@media screen and (max-width: 873px) {
+  .menu-principal {
+    display: none;
+  }
+  #simbolo-menu-fechado {
+    display: flex;
+  }
+}
